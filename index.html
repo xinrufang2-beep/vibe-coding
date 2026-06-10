@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>开口英语 App 高保真原型</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="prototype-board">
+      <section class="board-header">
+        <p class="eyebrow">High-fidelity mobile prototype</p>
+        <h1>开口英语</h1>
+        <p>一个专注“自然开口”的个人英语口语陪练 App。</p>
+      </section>
+
+      <section class="screens">
+        <article class="phone">
+          <div class="status-bar">
+            <span>9:41</span>
+            <span class="status-icons">5G 100%</span>
+          </div>
+          <div class="app-screen home-screen">
+            <header class="app-top">
+              <div>
+                <p class="muted">Good evening</p>
+                <h2>今天想随便聊几句吗？</h2>
+              </div>
+              <button class="icon-button" aria-label="设置">
+                <span></span>
+                <span></span>
+                <span></span>
+              </button>
+            </header>
+
+            <div class="speaking-orb">
+              <div class="wave wave-one"></div>
+              <div class="wave wave-two"></div>
+              <button class="mic-button" aria-label="开始说英语">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 14.5a3.2 3.2 0 0 0 3.2-3.2V6.2a3.2 3.2 0 1 0-6.4 0v5.1a3.2 3.2 0 0 0 3.2 3.2Z" />
+                  <path d="M18.4 10.8a6.4 6.4 0 0 1-12.8 0" />
+                  <path d="M12 17.2v3.3" />
+                  <path d="M8.8 20.5h6.4" />
+                </svg>
+              </button>
+            </div>
+
+            <div class="primary-copy">
+              <h3>Tap and speak</h3>
+              <p>你可以说英文，也可以卡住时直接说中文。</p>
+            </div>
+
+            <div class="role-strip">
+              <button class="role-pill active">Friend</button>
+              <button class="role-pill">Travel Buddy</button>
+              <button class="role-pill">Coach</button>
+            </div>
+
+            <section class="quiet-panel">
+              <div>
+                <p class="label">Today</p>
+                <strong>7 min spoken</strong>
+              </div>
+              <div>
+                <p class="label">Review</p>
+                <strong>5 expressions</strong>
+              </div>
+            </section>
+          </div>
+        </article>
+
+        <article class="phone">
+          <div class="status-bar">
+            <span>9:41</span>
+            <span class="status-icons">5G 100%</span>
+          </div>
+          <div class="app-screen role-screen">
+            <header class="compact-top">
+              <button class="back-button" aria-label="返回">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M15 18 9 12l6-6" />
+                </svg>
+              </button>
+              <h2>选择聊天角色</h2>
+            </header>
+
+            <div class="role-list">
+              <button class="role-card selected">
+                <span class="role-mark friend-mark"></span>
+                <span>
+                  <strong>Friend</strong>
+                  <small>轻松聊天，像朋友一样接住你的表达。</small>
+                </span>
+              </button>
+              <button class="role-card">
+                <span class="role-mark travel-mark"></span>
+                <span>
+                  <strong>Travel Buddy</strong>
+                  <small>聊旅行计划、酒店、餐厅、问路和长假。</small>
+                </span>
+              </button>
+              <button class="role-card">
+                <span class="role-mark coach-mark"></span>
+                <span>
+                  <strong>English Coach</strong>
+                  <small>更清楚地提示怎么说更自然。</small>
+                </span>
+              </button>
+            </div>
+
+            <section class="scenario-band">
+              <p class="label">Optional topic</p>
+              <h3>随便聊，或者说出你想聊的主题</h3>
+              <div class="topic-chips">
+                <button>Weekend</button>
+                <button>Long trip</button>
+                <button>Food</button>
+              </div>
+            </section>
+          </div>
+        </article>
+
+        <article class="phone featured-phone">
+          <div class="status-bar">
+            <span>9:41</span>
+            <span class="status-icons">5G 100%</span>
+          </div>
+          <div class="app-screen chat-screen">
+            <header class="chat-top">
+              <button class="back-button" aria-label="返回">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M15 18 9 12l6-6" />
+                </svg>
+              </button>
+              <div>
+                <h2>Travel Buddy</h2>
+                <p>Warm, casual, helpful</p>
+              </div>
+              <button class="text-button">Review</button>
+            </header>
+
+            <section class="chat-feed">
+              <div class="message ai">
+                <p>What kind of trip are you thinking about for your next holiday?</p>
+              </div>
+              <div class="message me">
+                <p>I want go Japan next month, maybe just walk walk.</p>
+              </div>
+              <div class="message ai with-tip">
+                <p>That sounds lovely. Japan is perfect for a relaxed trip.</p>
+                <div class="small-tip">
+                  <span>Small tip</span>
+                  <p>Say: “I’m going to Japan next month.”</p>
+                </div>
+                <p>Which city are you thinking about first?</p>
+              </div>
+              <div class="message me rescue">
+                <p>我想说我还没决定，想随便逛逛。</p>
+              </div>
+              <div class="message ai with-tip">
+                <p>You can say: “I haven’t decided yet. I just want to walk around and take it easy.”</p>
+                <button class="inline-action">Practice this sentence</button>
+              </div>
+            </section>
+
+            <footer class="voice-bar">
+              <button class="tool-button" aria-label="中文救援">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 5h14v10H8l-3 3V5Z" />
+                  <path d="M9 9h6" />
+                  <path d="M9 12h4" />
+                </svg>
+              </button>
+              <button class="record-button" aria-label="按住说话">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 14.5a3.2 3.2 0 0 0 3.2-3.2V6.2a3.2 3.2 0 1 0-6.4 0v5.1a3.2 3.2 0 0 0 3.2 3.2Z" />
+                  <path d="M18.4 10.8a6.4 6.4 0 0 1-12.8 0" />
+                </svg>
+                Hold to speak
+              </button>
+              <button class="tool-button" aria-label="更多表达">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 5v14" />
+                  <path d="M5 12h14" />
+                </svg>
+              </button>
+            </footer>
+          </div>
+        </article>
+
+        <article class="phone">
+          <div class="status-bar">
+            <span>9:41</span>
+            <span class="status-icons">5G 100%</span>
+          </div>
+          <div class="app-screen rescue-screen">
+            <header class="compact-top">
+              <button class="back-button" aria-label="关闭">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M6 6l12 12" />
+                  <path d="M18 6 6 18" />
+                </svg>
+              </button>
+              <h2>中文救援</h2>
+            </header>
+
+            <section class="rescue-card">
+              <p class="label">You said</p>
+              <h3>我想说我还没决定，想随便逛逛。</h3>
+            </section>
+
+            <section class="answer-card">
+              <p class="label">Try saying</p>
+              <h3>I haven’t decided yet. I just want to walk around and take it easy.</h3>
+              <div class="listen-row">
+                <button class="round-control" aria-label="播放">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="m8 5 11 7-11 7V5Z" />
+                  </svg>
+                </button>
+                <div class="audio-line">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+              </div>
+            </section>
+
+            <button class="wide-button">Use this in chat</button>
+            <button class="secondary-wide">More natural ways</button>
+          </div>
+        </article>
+
+        <article class="phone">
+          <div class="status-bar">
+            <span>9:41</span>
+            <span class="status-icons">5G 100%</span>
+          </div>
+          <div class="app-screen review-screen">
+            <header class="compact-top">
+              <button class="back-button" aria-label="返回">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M15 18 9 12l6-6" />
+                </svg>
+              </button>
+              <h2>今日复习</h2>
+            </header>
+
+            <section class="review-summary">
+              <p class="label">May 30</p>
+              <h3>今天你练了 12 分钟</h3>
+              <p>重点复习这些你刚才卡住或说得不自然的表达。</p>
+            </section>
+
+            <div class="review-list">
+              <article class="review-item">
+                <span class="item-index">01</span>
+                <div>
+                  <p class="muted">Instead of</p>
+                  <strong>I want go Japan.</strong>
+                  <p class="better">I’m going to Japan.</p>
+                </div>
+              </article>
+              <article class="review-item">
+                <span class="item-index">02</span>
+                <div>
+                  <p class="muted">Chinese rescue</p>
+                  <strong>随便逛逛</strong>
+                  <p class="better">Walk around and take it easy.</p>
+                </div>
+              </article>
+              <article class="review-item">
+                <span class="item-index">03</span>
+                <div>
+                  <p class="muted">Natural phrase</p>
+                  <strong>I haven’t decided yet.</strong>
+                  <p class="better">Use it when plans are not fixed.</p>
+                </div>
+              </article>
+            </div>
+
+            <button class="wide-button">Practice 3 sentences</button>
+          </div>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
